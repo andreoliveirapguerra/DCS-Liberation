@@ -1,0 +1,28 @@
+{
+    "nameInUI": "Combined Arms",
+    "defaultValue": true,
+    "specificOptions": [
+        {
+            "nameInUI": "Game master slot (at least 1)",
+            "mnemonic": "gamemaster",
+            "defaultValue": true
+        },
+        {
+            "nameInUI": "Tactical commander slot (at least 1, lets pilots/commanders control ground units)",
+            "mnemonic": "tacticalcommander",
+            "defaultValue": true
+        },
+        {
+            "nameInUI": "JTAC/Operator slot (at least 1)",
+            "mnemonic": "jtac",
+            "defaultValue": true
+        },
+        {
+            "nameInUI": "Observer slot (at least 1)",
+            "mnemonic": "observer",
+            "defaultValue": false
+        }
+    ],
+    "scriptsWorkOrders": [],
+    "configurationWorkOrders": []
+}

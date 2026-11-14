@@ -1,0 +1,1 @@
+start .\venv\Scripts\python.exe -m qt_ui.main

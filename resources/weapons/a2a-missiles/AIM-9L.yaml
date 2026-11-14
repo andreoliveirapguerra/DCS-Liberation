@@ -1,0 +1,20 @@
+name: AIM-9L
+year: 1977
+fallback: AIM-9Juli
+clsids:
+  - "{AIM-9L}"
+  - "LAU-105_1*AIM-9L_L"
+  - "LAU-105_1*AIM-9L_R"
+  - "LAU-115_LAU-127_AIM-9L"
+  - "LAU-115_LAU-127_AIM-9L_R"
+  - "LAU-127_AIM-9L"
+  - "{LAU-138 wtip - AIM-9L}"
+  - "{LAU-7 - AIM-9L}"
+  - "{AIM-9L-ON-ADAPTER}"
+  - "{JAS39_AIM-9L}"
+  - "{Rb_74}"
+  - "{Robot74}"
+  - "{LAU-7_AIM-9L_Left}"
+  - "{LAU-7_AIM-9L_Right}"
+  - "{GD_F100_AIM-9L_x1_Left}"
+  - "{GD_F100_AIM-9L_x1_Right}"

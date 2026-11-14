@@ -1,0 +1,26 @@
+description:
+  "The Sukhoi Su-35S is a single-seat, twin-engine, thrust-vectoring generation 4++ air-superiority fighter, with the Irbis-E radar and R-77 / R-27 / R-73 weapons, also able to employ air-to-ground ordnance. Requires the Su-35S mod."
+introduced: 2014
+manufacturer: Sukhoi
+origin: USSR/Russia
+price: 35
+role: Air-Superiority Fighter
+max_range: 300
+variants:
+  Su-35S Flanker-E: {}
+tasks:
+  Anti-ship: 90
+  BAI: 560
+  BARCAP: 490
+  CAS: 560
+  DEAD: 300
+  Escort: 490
+  Fighter sweep: 490
+  Intercept: 490
+  OCA/Aircraft: 560
+  OCA/Runway: 450
+  SEAD: 20
+  SEAD Escort: 20
+  Strike: 450
+  TARCAP: 490
+hit_points: 20

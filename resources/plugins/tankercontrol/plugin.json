@@ -1,0 +1,23 @@
+{
+    "nameInUI": "Tanker F10 control",
+    "defaultValue": true,
+    "specificOptions": [
+        {
+            "nameInUI": "Tanker markers (tanker:start / tanker:end) only from JTAC/CA slots, not from aircraft",
+            "mnemonic": "markersjtaconly",
+            "defaultValue": true
+        },
+        {
+            "nameInUI": "Tanker control debug messages",
+            "mnemonic": "debug",
+            "defaultValue": false
+        }
+    ],
+    "scriptsWorkOrders": [
+        {
+            "file": "tankercontrol.lua",
+            "mnemonic": "tankercontrol-script"
+        }
+    ],
+    "configurationWorkOrders": []
+}

@@ -1,0 +1,26 @@
+description:
+  "The Sukhoi Su-30SM is a twin-engine, two-seat multirole fighter, the Russian Aerospace Forces' modernized Su-30 with thrust-vectoring engines, a Bars-M radar and R-77 / Kh-31 / Kh-29 capability. Requires the Su-30SM mod."
+introduced: 2012
+manufacturer: Sukhoi
+origin: USSR/Russia
+price: 28
+role: Multirole Fighter
+max_range: 300
+variants:
+  Su-30SM Flanker-H: {}
+tasks:
+  Anti-ship: 90
+  BAI: 560
+  BARCAP: 490
+  CAS: 560
+  DEAD: 300
+  Escort: 490
+  Fighter sweep: 490
+  Intercept: 490
+  OCA/Aircraft: 560
+  OCA/Runway: 450
+  SEAD: 20
+  SEAD Escort: 20
+  Strike: 450
+  TARCAP: 490
+hit_points: 20

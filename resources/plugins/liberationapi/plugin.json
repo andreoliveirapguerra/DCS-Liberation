@@ -1,0 +1,38 @@
+{
+    "nameInUI": "Web API (live theater, GCI, JTAC, action record)",
+    "defaultValue": false,
+    "specificOptions": [
+        {
+            "nameInUI": "Live theater view (control points, front lines, air and ground picture)",
+            "mnemonic": "theatre",
+            "defaultValue": true
+        },
+        {
+            "nameInUI": "GCI calls from the web controller",
+            "mnemonic": "gci",
+            "defaultValue": true
+        },
+        {
+            "nameInUI": "JTAC station (9-lines, smoke/laser marks, ground orders)",
+            "mnemonic": "jtac",
+            "defaultValue": true
+        },
+        {
+            "nameInUI": "Pilot action record (kills, sorties, flight time, precision...)",
+            "mnemonic": "record",
+            "defaultValue": true
+        },
+        {
+            "nameInUI": "Web API debug log",
+            "mnemonic": "debug",
+            "defaultValue": false
+        }
+    ],
+    "scriptsWorkOrders": [
+        {
+            "file": "liberationapi.lua",
+            "mnemonic": "liberationapi-script"
+        }
+    ],
+    "configurationWorkOrders": []
+}
