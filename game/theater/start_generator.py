@@ -64,6 +64,7 @@ class ModSettings:
     jas39_gripen: bool = False
     su57_felon: bool = False
     flankers_su30sm_su35s: bool = False
+    f15ex: bool = False
     frenchpack: bool = False
     high_digit_sams: bool = False
     ov10a_bronco: bool = False

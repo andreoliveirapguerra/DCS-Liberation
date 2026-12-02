@@ -206,6 +206,7 @@ class NewGameWizard(QtWidgets.QWizard):
             jas39_gripen=self.field("jas39_gripen"),
             su57_felon=self.field("su57_felon"),
             flankers_su30sm_su35s=self.field("flankers_su30sm_su35s"),
+            f15ex=self.field("f15ex"),
             ov10a_bronco=self.field("ov10a_bronco"),
             frenchpack=self.field("frenchpack"),
             high_digit_sams=self.field("high_digit_sams"),
@@ -824,6 +825,10 @@ class GeneratorOptions(QtWidgets.QWizardPage):
         flankers_su30sm_su35s.setChecked(mod_settings.flankers_su30sm_su35s)
         self.registerField("flankers_su30sm_su35s", flankers_su30sm_su35s)
 
+        f15ex = QtWidgets.QCheckBox()
+        f15ex.setChecked(mod_settings.f15ex)
+        self.registerField("f15ex", f15ex)
+
         ov10a_bronco = QtWidgets.QCheckBox()
         ov10a_bronco.setChecked(mod_settings.ov10a_bronco)
         self.registerField("ov10a_bronco", ov10a_bronco)
@@ -888,6 +893,9 @@ class GeneratorOptions(QtWidgets.QWizardPage):
         modLayout_row += 1
         modLayout.addWidget(QtWidgets.QLabel("Su-30SM / Su-35S"), modLayout_row, 0)
         modLayout.addWidget(flankers_su30sm_su35s, modLayout_row, 1)
+        modLayout_row += 1
+        modLayout.addWidget(QtWidgets.QLabel("F-15EX Eagle II"), modLayout_row, 0)
+        modLayout.addWidget(f15ex, modLayout_row, 1)
         modLayout_row += 1
         modLayout.addWidget(QtWidgets.QLabel("OV-10A Bronco"), modLayout_row, 0)
         modLayout.addWidget(ov10a_bronco, modLayout_row, 1)

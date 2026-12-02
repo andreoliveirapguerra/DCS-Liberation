@@ -343,6 +343,7 @@ def create_game(params: CreateGameParams) -> Game:
             jas39_gripen=False,
             su57_felon=False,
             flankers_su30sm_su35s=False,
+            f15ex=False,
             frenchpack=False,
             high_digit_sams=False,
         ),

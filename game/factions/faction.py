@@ -322,6 +322,10 @@ class Faction:
         if not mod_settings.flankers_su30sm_su35s:
             self.remove_aircraft("Su-30SM")
             self.remove_aircraft("Su-35S")
+        if not mod_settings.f15ex:
+            self.remove_aircraft("F15EX_CFT")
+            self.remove_aircraft("F15EX")
+            self.remove_aircraft("F15IA")
         if not mod_settings.ov10a_bronco:
             self.remove_aircraft("Bronco-OV-10A")
         if not mod_settings.fa18efg:

@@ -2,6 +2,7 @@ from .a4ec import *
 from .f104 import *
 from .f22a import *
 from .f4 import *
+from .f15ex import *
 from .flankers import *
 from .frenchpack import *
 from .hercules import *
